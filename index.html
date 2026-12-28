@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veeam: Interview Briefing &amp; Product Analysis</title>
+<meta name="description" content="Interview briefing on Veeam: market position, competitors, product portfolio, outlook, and interview preparation for a sales and channel leadership role.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<style>
+:root{
+  --forest:#0d3328;
+  --green:#1a5c43;
+  --accent:#21845d;
+  --accent-dark:#176556;
+  --tint:#f0f8f4;
+  --tint-2:#e3f1ea;
+  --ink:#1b2530;
+  --muted:#56616c;
+  --line:#cfdcd5;
+  --line-strong:#9fb8ac;
+  --on-dark:#e6f2ec;
+  --on-dark-muted:#a9cbbb;
+  --sans:'Inter',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --head:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;
+  --wrap:1080px;
+}
+*,*::before,*::after{box-sizing:border-box;border-radius:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-dark);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--forest)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3,h4{font-family:var(--head);color:var(--forest);line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0 0 1em;text-wrap:pretty}
+strong{font-weight:600}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.label{font-family:var(--head);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-dark)}
+.num{font-variant-numeric:tabular-nums lining-nums}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:50;background:var(--forest);border-bottom:1px solid #1f4a3c}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-family:var(--head);font-weight:700;font-size:17px;color:#fff;text-decoration:none;letter-spacing:.01em;display:flex;align-items:center;gap:10px}
+.brand-mark{display:inline-block;width:12px;height:12px;background:var(--accent);border:1px solid #6fc29e}
+.brand:hover{color:#fff}
+.nav ul{list-style:none;display:flex;gap:0;margin:0;padding:0}
+.nav li a{display:block;padding:0 14px;line-height:60px;color:var(--on-dark-muted);font-family:var(--head);font-size:13px;font-weight:500;letter-spacing:.04em;text-decoration:none;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+.nav li a:hover{color:#fff;border-bottom-color:var(--accent)}
+.nav li a .n{color:#6fc29e;margin-right:6px;font-variant-numeric:tabular-nums}
+.nav-toggle{display:none;background:none;border:1px solid #3d6b5a;color:#fff;width:42px;height:38px;font-size:17px;cursor:pointer}
+
+/* HERO */
+.hero{background:var(--forest);color:var(--on-dark);padding:84px 0 72px;border-top:1px solid #1f4a3c}
+.hero .label{color:#8fd3b2}
+.hero h1{color:#fff;font-size:clamp(36px,5.6vw,62px);font-weight:700;letter-spacing:-.025em;margin:18px 0 26px;max-width:15ch}
+.hero .lead{font-size:clamp(17px,1.9vw,20px);line-height:1.6;color:var(--on-dark);max-width:62ch;border-left:2px solid var(--accent);padding-left:22px;margin:0 0 34px}
+.hero .lead strong{color:#fff}
+.meta{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid #285a49;padding-top:18px;font-family:var(--head);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--on-dark-muted)}
+.meta span{padding-right:18px;margin-right:18px;border-right:1px solid #285a49}
+.meta span:last-child{border-right:0;margin-right:0;padding-right:0}
+
+/* STATS */
+.stats{background:var(--green);color:#fff;border-top:1px solid #2a7458;border-bottom:1px solid #0a2a20}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:30px 24px;border-left:1px solid #2f7a5e}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font-family:var(--head);font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.02em;line-height:1;font-variant-numeric:tabular-nums lining-nums}
+.stat span{display:block;margin-top:10px;font-family:var(--head);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#cde8db}
+.stat small{display:block;margin-top:4px;font-size:12px;color:#a9d3c0}
+
+/* SECTIONS */
+section.block{padding:84px 0;border-bottom:1px solid var(--line)}
+section.block.tinted{background:var(--tint)}
+.sec-head{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:start;margin-bottom:40px}
+.sec-num{font-family:var(--head);font-size:56px;font-weight:700;line-height:.9;color:var(--accent);font-variant-numeric:tabular-nums;border-top:2px solid var(--accent);padding-top:12px}
+.sec-head h2{font-size:clamp(28px,3.4vw,38px);font-weight:700;letter-spacing:-.015em;margin-top:6px}
+.sec-head p{margin:14px 0 0;color:var(--muted);max-width:62ch}
+.body-col{margin-left:144px}
+h3.sub{font-size:22px;font-weight:600;margin:48px 0 14px;display:flex;gap:14px;align-items:baseline}
+h3.sub:first-child{margin-top:0}
+h3.sub .k{font-size:13px;font-weight:600;letter-spacing:.12em;color:var(--accent-dark);border:1px solid var(--accent);padding:2px 7px;line-height:1.3}
+.prose{max-width:70ch}
+.sources{font-size:13px;color:var(--muted);margin-top:14px;border-top:1px solid var(--line);padding-top:10px;max-width:78ch}
+.sources .label{font-size:11px;margin-right:8px;color:var(--muted)}
+
+/* TABLES */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);margin:18px 0 6px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+th,td{text-align:left;vertical-align:top;padding:14px 16px;border-bottom:1px solid var(--line)}
+th + th,td + td{border-left:1px solid var(--line)}
+thead th{background:var(--tint);font-family:var(--head);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--forest);border-bottom:1px solid var(--line-strong)}
+tbody tr:last-child td{border-bottom:0}
+td.q{font-family:var(--head);font-weight:600;color:var(--forest);width:26%}
+.overview td.q{width:24%}
+
+/* CALLOUTS */
+blockquote.pull{margin:40px 0 0;padding:28px 0 28px 32px;border-left:3px solid var(--accent);font-family:var(--head);font-size:clamp(20px,2.4vw,26px);font-weight:500;line-height:1.4;color:var(--forest);max-width:46ch;letter-spacing:-.005em}
+blockquote.pull cite{display:block;margin-top:16px;font-style:normal;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-dark)}
+.callout{border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--tint);padding:18px 22px;margin:22px 0;max-width:78ch}
+.tinted .callout{background:#fff}
+.callout .label{display:block;margin-bottom:6px}
+.callout p:last-child{margin-bottom:0}
+.alert{border:1px solid #d9c9a3;border-left:3px solid #9a6b12;background:#fbf7ee;padding:18px 22px;margin:22px 0;max-width:78ch}
+.alert .label{color:#7a5410;display:block;margin-bottom:6px}
+.alert p:last-child{margin-bottom:0}
+
+/* LISTS */
+ul.ticks{list-style:none;padding:0;margin:14px 0 18px;max-width:70ch;border-top:1px solid var(--line)}
+ul.ticks li{padding:10px 0 10px 26px;border-bottom:1px solid var(--line);position:relative}
+ul.ticks li::before{content:"";position:absolute;left:2px;top:19px;width:9px;height:9px;border:1px solid var(--accent);background:var(--tint-2)}
+.cols-2{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.cols-2 ul.ticks{margin-top:0}
+
+/* MARKET COVERAGE FIGURE */
+.figure{margin:26px 0 10px;border:1px solid var(--line);background:#fff;padding:22px}
+.figure svg{display:block;width:100%;height:auto}
+.figure figcaption{margin-top:12px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+.figure figcaption .label{font-size:11px;margin-right:8px}
+
+/* COMPETITOR GRID */
+.comp{border:1px solid var(--line);margin-top:18px;background:#fff}
+.comp-row{display:grid;grid-template-columns:200px 1fr 1fr;border-bottom:1px solid var(--line)}
+.comp-row:last-child{border-bottom:0}
+.comp-row > div{padding:18px 20px}
+.comp-row > div + div{border-left:1px solid var(--line)}
+.comp-head{background:var(--tint);border-bottom:1px solid var(--line-strong)}
+.comp-head > div{font-family:var(--head);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--forest);padding-top:14px;padding-bottom:14px}
+.comp-name{background:var(--forest);color:#fff;font-family:var(--head);font-size:19px;font-weight:600;letter-spacing:-.005em;display:flex;flex-direction:column;justify-content:flex-start;gap:8px}
+.comp-name em{font-style:normal;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#8fd3b2}
+.comp-row .cell-label{display:none}
+.comp-row p{margin:0}
+
+/* TIERS */
+.tiers{border:1px solid var(--line);margin:18px 0 6px;background:#fff}
+.tier{display:flex;border-bottom:1px solid var(--line)}
+.tier:last-child{border-bottom:0}
+.tier-label{flex:0 0 230px;background:var(--tint);border-right:1px solid var(--line);padding:18px 20px;font-family:var(--head);font-weight:600;font-size:17px;color:var(--forest)}
+.tier-label small{display:block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:4px}
+.tier-body{flex:1;padding:18px 22px}
+.tier-body p{margin:0}
+.tier-body p + p{margin-top:6px;color:var(--muted);font-size:14px}
+.tier.step .tier-label{background:var(--forest);color:#fff;border-right-color:var(--forest)}
+.tier.step .tier-label small{color:#8fd3b2}
+.tier.step:nth-child(2) .tier-label{background:var(--green);border-right-color:var(--green)}
+.tier.step:nth-child(3) .tier-label{background:var(--accent);border-right-color:var(--accent)}
+.tier.step:nth-child(3) .tier-label small{color:#e3f7ee}
+
+/* OUTLOOK */
+.assess{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:#fff;margin-bottom:46px}
+.assess > div{padding:24px 26px}
+.assess > div + div{border-left:1px solid var(--line)}
+.assess .big{font-family:var(--head);font-size:22px;font-weight:600;line-height:1.35;color:var(--forest);margin:8px 0 0}
+ol.opps{list-style:none;padding:0;margin:16px 0 0;counter-reset:opp;border-top:1px solid var(--line)}
+ol.opps li{counter-increment:opp;display:grid;grid-template-columns:64px 1fr;gap:0 18px;padding:22px 0;border-bottom:1px solid var(--line)}
+ol.opps li::before{content:counter(opp,decimal-leading-zero);font-family:var(--head);font-size:30px;font-weight:700;color:var(--accent);line-height:1;font-variant-numeric:tabular-nums}
+ol.opps h4{font-size:18px;font-weight:600;margin:2px 0 8px}
+ol.opps p{margin:0 0 6px;max-width:68ch}
+ol.opps .impl{font-size:14px;color:var(--muted)}
+ol.opps .impl strong{color:var(--accent-dark);font-family:var(--head);font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-right:6px}
+.risks{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);margin-top:16px;background:#fff}
+.risk{padding:20px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.risk:nth-child(3n){border-right:0}
+.risk:nth-last-child(-n+3){border-bottom:0}
+.risk h4{font-size:16px;font-weight:600;margin-bottom:6px;display:flex;align-items:center;gap:10px}
+.risk h4::before{content:"";width:8px;height:8px;background:#9a6b12;flex:0 0 8px}
+.risk p{margin:0;font-size:15px;color:#33404c}
+
+/* INTERVIEW PREP */
+.qa{list-style:none;padding:0;margin:16px 0 0;border:1px solid var(--line);background:#fff}
+.qa li{display:grid;grid-template-columns:190px 1fr;border-bottom:1px solid var(--line)}
+.qa li:last-child{border-bottom:0}
+.qa .qa-label{padding:22px 20px;background:var(--tint);border-right:1px solid var(--line);font-family:var(--head);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-dark)}
+.qa .qa-label b{display:block;font-size:32px;letter-spacing:-.01em;color:var(--accent);margin-bottom:6px;font-variant-numeric:tabular-nums}
+.qa .qa-body{padding:22px 26px}
+.qa .qa-q{font-family:var(--head);font-weight:700;font-size:20px;color:var(--forest);margin:0 0 12px}
+.qa .qa-a{font-style:italic;color:#2c3945;margin:0 0 10px;max-width:70ch}
+.qa .qa-a:last-child{margin-bottom:0}
+ol.asks{padding:0;margin:16px 0 0;list-style:none;counter-reset:ask;border-top:1px solid var(--line);max-width:78ch}
+ol.asks li{counter-increment:ask;padding:14px 0 14px 46px;border-bottom:1px solid var(--line);position:relative;font-weight:500}
+ol.asks li::before{content:counter(ask);position:absolute;left:0;top:13px;width:28px;height:28px;border:1px solid var(--accent);color:var(--accent-dark);font-family:var(--head);font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums}
+.pillars-band{background:var(--forest);color:var(--on-dark);padding:70px 0;margin-top:70px}
+.pillars-band .label{color:#8fd3b2}
+.pillars-band h3{color:#fff;font-size:clamp(26px,3vw,34px);font-weight:700;margin:12px 0 30px;letter-spacing:-.015em}
+ol.pillars{list-style:none;padding:0;margin:0;counter-reset:pil;border-top:1px solid #285a49}
+ol.pillars li{counter-increment:pil;display:grid;grid-template-columns:110px 260px 1fr;gap:0 24px;align-items:baseline;padding:24px 0;border-bottom:1px solid #285a49}
+ol.pillars li::before{content:counter(pil,decimal-leading-zero);font-family:var(--head);font-size:52px;font-weight:700;line-height:1;color:#5cc495;font-variant-numeric:tabular-nums}
+ol.pillars h4{color:#fff;font-size:21px;font-weight:600}
+ol.pillars p{margin:0;color:var(--on-dark)}
+.pillars-band blockquote.pull{color:#fff;border-left-color:#5cc495;max-width:52ch}
+.pillars-band blockquote.pull cite{color:#8fd3b2}
+
+/* FOOTER */
+footer{background:var(--forest);color:var(--on-dark-muted);text-align:center;padding:40px 0 44px;border-top:1px solid #285a49;font-size:14px}
+footer .f-title{font-family:var(--head);font-weight:600;color:#fff;font-size:16px;margin-bottom:8px}
+footer p{margin:4px auto;max-width:70ch}
+footer a{color:#a9e0c6}
+footer a:hover{color:#fff}
+
+/* RESPONSIVE */
+@media (max-width:980px){
+  .nav li a{padding:0 9px;font-size:12px}
+  .nav li a .n{display:none}
+  .body-col{margin-left:0}
+  .sec-head{grid-template-columns:84px 1fr}
+  .sec-num{font-size:42px}
+  .comp-row{grid-template-columns:160px 1fr 1fr}
+  ol.pillars li{grid-template-columns:84px 1fr;}
+  ol.pillars li p{grid-column:2}
+  .risks{grid-template-columns:1fr 1fr}
+  .risk:nth-child(3n){border-right:1px solid var(--line)}
+  .risk:nth-child(2n){border-right:0}
+  .risk:nth-last-child(-n+3){border-bottom:1px solid var(--line)}
+  .risk:nth-last-child(-n+2){border-bottom:0}
+}
+@media (max-width:700px){
+  body{font-size:15.5px}
+  .wrap{padding:0 20px}
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center}
+  .nav ul{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--forest);border-top:1px solid #285a49;border-bottom:1px solid #285a49}
+  .nav ul.open{display:flex}
+  .nav li a{line-height:1;padding:16px 20px;font-size:14px;border-bottom:1px solid #1f4a3c}
+  .nav li a .n{display:inline}
+  .nav li a:hover{border-bottom-color:#1f4a3c;background:#123f32}
+  .hero{padding:56px 0 48px}
+  .meta{flex-direction:column;gap:6px}
+  .meta span{border-right:0;margin-right:0;padding-right:0}
+  .stats .wrap{grid-template-columns:1fr 1fr;padding:0}
+  .stat{padding:22px 20px;border-left:0;border-bottom:1px solid #2f7a5e}
+  .stat:first-child{padding-left:20px}
+  .stat:nth-child(odd){border-right:1px solid #2f7a5e}
+  .stat:nth-last-child(-n+2){border-bottom:0}
+  section.block{padding:56px 0}
+  .sec-head{grid-template-columns:1fr;gap:10px;margin-bottom:28px}
+  .sec-num{font-size:36px;border-top-width:2px;width:72px}
+  .cols-2{grid-template-columns:1fr}
+  .comp-head{display:none}
+  .comp-row{grid-template-columns:1fr}
+  .comp-row > div + div{border-left:0;border-top:1px solid var(--line)}
+  .comp-row .cell-label{display:block;margin-bottom:6px;font-size:11px}
+  .tier{flex-direction:column}
+  .tier-label{flex:none;border-right:0;border-bottom:1px solid var(--line)}
+  .assess{grid-template-columns:1fr}
+  .assess > div + div{border-left:0;border-top:1px solid var(--line)}
+  ol.opps li{grid-template-columns:44px 1fr;gap:0 12px}
+  ol.opps li::before{font-size:24px}
+  .risks{grid-template-columns:1fr}
+  .risk,.risk:nth-child(3n),.risk:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}
+  .risk:nth-last-child(-n+3),.risk:nth-last-child(-n+2){border-bottom:1px solid var(--line)}
+  .risk:last-child{border-bottom:0}
+  .qa li{grid-template-columns:1fr}
+  .qa .qa-label{border-right:0;border-bottom:1px solid var(--line);padding:14px 20px;display:flex;align-items:baseline;gap:12px}
+  .qa .qa-label b{font-size:24px;margin:0}
+  .qa .qa-body{padding:18px 20px}
+  .pillars-band{padding:52px 0;margin-top:52px}
+  ol.pillars li{grid-template-columns:60px 1fr;gap:4px 14px}
+  ol.pillars li::before{font-size:36px;grid-row:span 2}
+  blockquote.pull{padding:18px 0 18px 20px}
+}
+@media print{
+  .nav{position:static}
+  .nav ul,.nav-toggle{display:none}
+  section.block{padding:36px 0}
+  .table-scroll{overflow:visible}
+  table{min-width:0}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Primary">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Veeam Briefing</a>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+    <ul id="nav-links">
+      <li><a href="#overview"><span class="n">01</span>Overview</a></li>
+      <li><a href="#market"><span class="n">02</span>Market</a></li>
+      <li><a href="#competitors"><span class="n">03</span>Competitors</a></li>
+      <li><a href="#portfolio"><span class="n">04</span>Portfolio</a></li>
+      <li><a href="#outlook"><span class="n">05</span>Outlook</a></li>
+      <li><a href="#prep"><span class="n">06</span>Interview Prep</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="label">Sales &amp; Channel Leadership &middot; Interview Preparation</div>
+    <h1>Veeam: Interview Briefing &amp; Product Analysis</h1>
+    <p class="lead"><strong>Veeam is an established data-protection leader trying to become a broader data security, cyber resilience, and AI governance platform.</strong> Its opportunity is much bigger than backing up virtual machines. Its challenge is convincing customers&mdash;and enabling its sellers and partners&mdash;to buy that broader value proposition.</p>
+    <div class="meta">
+      <span>Prepared for Gene Hawks</span>
+      <span>Research current to December 27, 2026</span>
+      <span>Sales/Channel Leadership Frame</span>
+    </div>
+  </div>
+</header>
+
+<div class="stats" role="region" aria-label="Key figures">
+  <div class="wrap">
+    <div class="stat"><b>550K+</b><span>Customers</span><small>Company-reported</small></div>
+    <div class="stat"><b>~80%</b><span>Fortune 500</span><small>Company-reported</small></div>
+    <div class="stat"><b>$2B+</b><span>Annual Recurring Revenue</span><small>Company-reported</small></div>
+    <div class="stat"><b>10&times;</b><span>Gartner MQ Leader</span><small>Consecutive placements</small></div>
+  </div>
+</div>
+
+<main>
+
+<!-- 01 OVERVIEW -->
+<section class="block" id="overview">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">01</div>
+      <div>
+        <div class="label">Executive Overview</div>
+        <h2>What you should know before walking in</h2>
+        <p>Company metrics and analyst rankings are attributed to their sources. Competitive judgments and the outlook are analysis, not company guidance.</p>
+      </div>
+    </div>
+    <div class="body-col">
+      <div class="table-scroll">
+        <table class="overview">
+          <thead><tr><th>Question</th><th>Interview-ready answer</th></tr></thead>
+          <tbody>
+            <tr><td class="q">What does Veeam do?</td><td>Protects and recovers enterprise data across on-premises infrastructure, public clouds, SaaS applications, identities, and Kubernetes. It is expanding into sensitive-data security and AI governance.</td></tr>
+            <tr><td class="q">Market position</td><td>A leading incumbent, not an emerging challenger. Veeam reports the <strong>No. 1 worldwide data-protection software</strong> position in IDC&rsquo;s first-half 2026 tracker.</td></tr>
+            <tr><td class="q">Scale</td><td>More than <strong class="num">550,000 customers</strong>, approximately <strong class="num">80% of the Fortune 500</strong>, and <strong class="num">over $2 billion</strong> in annual recurring revenue.</td></tr>
+            <tr><td class="q">Who leads it?</td><td>CEO <strong>Anand Eswaran</strong>. Veeam identifies Seattle as its headquarters.</td></tr>
+            <tr><td class="q">Main competitors</td><td>Rubrik, Commvault, Cohesity (including the NetBackup business), and Dell. Druva, Acronis, HYCU, and native cloud services matter in particular segments.</td></tr>
+            <tr><td class="q">Core advantage</td><td>Broad infrastructure support, flexible deployment and recovery, a large installed base, and an ecosystem of roughly <strong class="num">34,000</strong> partners.</td></tr>
+            <tr><td class="q">Strategic opportunity</td><td>Expand from backup administration into business resilience, security, identity recovery, SaaS protection, and trusted AI adoption.</td></tr>
+            <tr><td class="q">Main execution risk</td><td>Making a growing portfolio simple to buy, sell, deploy, and operate while defending against strong competitors.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sources"><span class="label">Sources</span><a href="https://www.veeam.com/blog/idc-data-protection-market-share-tracker.html" target="_blank" rel="noopener">Veeam&rsquo;s IDC market-position update</a> &middot; <a href="https://www.veeam.com/company/press-release/not-just-protected-but-trusted-veeam-marks-a-decade-as-a-leader-in-the-2026-gartner-magic-quadrant-for-backup-and-data-protection-platforms.html" target="_blank" rel="noopener">2026 Gartner announcement and company metrics</a></p>
+      <blockquote class="pull">&ldquo;Veeam helps organizations keep their data recoverable and their businesses operating, and it is extending that foundation into data security, governance, and safe AI adoption.&rdquo;<cite>Your one-sentence description</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- 02 MARKET -->
+<section class="block tinted" id="market">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">02</div>
+      <div>
+        <div class="label">Where Veeam Sits in the Market</div>
+        <h2>A virtualization specialist that now covers the whole data estate</h2>
+      </div>
+    </div>
+    <div class="body-col">
+      <h3 class="sub"><span class="k">A</span>Beyond its virtualization roots</h3>
+      <div class="prose"><p>Veeam&rsquo;s reputation was built on virtual-machine backup and recovery. Its current portfolio spans seven distinct coverage areas:</p></div>
+
+      <figure class="figure">
+        <svg viewBox="0 0 760 250" role="img" aria-labelledby="fig1t">
+          <title id="fig1t">Veeam coverage expanding outward from virtualization roots</title>
+          <g font-family="Space Grotesk, sans-serif">
+            <rect x="290" y="95" width="180" height="60" fill="#0d3328"/>
+            <text x="380" y="121" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="600">Recovery core</text>
+            <text x="380" y="140" text-anchor="middle" fill="#a9cbbb" font-size="11" letter-spacing="1.5">VIRTUAL MACHINES</text>
+            <g stroke="#21845d" stroke-width="1" fill="none">
+              <path d="M290 110 H210 V40 H180"/><path d="M290 125 H180"/><path d="M290 140 H210 V210 H180"/>
+              <path d="M470 105 H550 V30 H580"/><path d="M470 118 H550 V95 H580"/><path d="M470 132 H550 V160 H580"/><path d="M470 145 H550 V222 H580"/>
+            </g>
+            <g fill="#ffffff" stroke="#9fb8ac" stroke-width="1">
+              <rect x="20" y="22" width="160" height="36"/><rect x="20" y="107" width="160" height="36"/><rect x="20" y="192" width="160" height="36"/>
+              <rect x="580" y="12" width="160" height="36"/><rect x="580" y="77" width="160" height="36"/><rect x="580" y="142" width="160" height="36"/><rect x="580" y="204" width="160" height="36"/>
+            </g>
+            <g fill="#0d3328" font-size="12.5" font-weight="500">
+              <text x="32" y="45">Virtual &amp; physical infra</text>
+              <text x="32" y="130">AWS · Azure · Google Cloud</text>
+              <text x="32" y="215">Microsoft 365 · Salesforce</text>
+              <text x="592" y="35">Entra ID · AD recovery</text>
+              <text x="592" y="100">Kubernetes (Kasten)</text>
+              <text x="592" y="165">Unstructured file/object</text>
+              <text x="592" y="227">Data security · AI gov.</text>
+            </g>
+            <g fill="#21845d"><rect x="176" y="37" width="7" height="7"/><rect x="176" y="122" width="7" height="7"/><rect x="176" y="207" width="7" height="7"/><rect x="577" y="27" width="7" height="7"/><rect x="577" y="92" width="7" height="7"/><rect x="577" y="157" width="7" height="7"/><rect x="577" y="219" width="7" height="7"/></g>
+          </g>
+        </svg>
+        <figcaption><span class="label">Fig. 1</span>Coverage areas radiating from Veeam&rsquo;s original VM-recovery core. Source: <a href="https://www.veeam.com/workloads/all-workloads" target="_blank" rel="noopener">Veeam workload coverage</a>.</figcaption>
+      </figure>
+
+      <div class="callout">
+        <span class="label">Commercial implication</span>
+        <p>The installed base is a substantial expansion opportunity. The sales motion does not have to begin with replacing another vendor; it can begin with identifying unprotected workloads and unmet recovery requirements inside existing accounts.</p>
+      </div>
+
+      <h3 class="sub"><span class="k">B</span>Market leadership is credible&mdash;but needs context</h3>
+      <div class="prose"><p>Veeam reports:</p></div>
+      <ul class="ticks">
+        <li><strong>No. 1 globally in data-protection software</strong>, based on IDC&rsquo;s first-half 2026 tracker.</li>
+        <li><strong>Ten consecutive Gartner Magic Quadrant Leader placements.</strong></li>
+        <li><strong>Highest in Ability to Execute for seven consecutive evaluations</strong>, according to its announcement.</li>
+      </ul>
+      <div class="alert">
+        <span class="label">Read the rankings carefully</span>
+        <p>These are useful evidence of scale and execution. They do <strong>not</strong> mean Veeam is the best fit for every workload or holds a monopoly on innovation. &ldquo;No. 1&rdquo; refers to a defined software market and measurement period&mdash;not the entire cybersecurity industry.</p>
+      </div>
+
+      <h3 class="sub"><span class="k">C</span>The partner ecosystem is a strategic asset</h3>
+      <div class="prose"><p>Veeam&rsquo;s CEO describes a partner community of <strong class="num">nearly 34,000</strong>, spanning resellers, service providers, global systems integrators, and technology alliances. For a sales or channel leader, the opportunity is not merely recruiting more partners. It is improving:</p></div>
+      <div class="cols-2">
+        <ul class="ticks">
+          <li>Productive partner coverage</li>
+          <li>Joint account planning</li>
+          <li>Technical and commercial readiness</li>
+        </ul>
+        <ul class="ticks">
+          <li>Partner-sourced and partner-influenced pipeline</li>
+          <li>Managed backup and disaster-recovery services</li>
+          <li>Expansion across multiple Veeam offerings</li>
+        </ul>
+      </div>
+      <div class="callout">
+        <span class="label">My assessment</span>
+        <p>The ecosystem can amplify growth, but a large partner count alone says little about partner productivity. The opportunity is productivity, not just count&mdash;an excellent topic to explore in the interview.</p>
+      </div>
+      <p class="sources"><span class="label">Sources</span><a href="https://www.veeam.com/blog/idc-data-protection-market-share-tracker.html" target="_blank" rel="noopener">IDC positioning and CEO market update</a> &middot; <a href="https://www.veeam.com/company/press-release/not-just-protected-but-trusted-veeam-marks-a-decade-as-a-leader-in-the-2026-gartner-magic-quadrant-for-backup-and-data-protection-platforms.html" target="_blank" rel="noopener">Gartner positioning</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 COMPETITORS -->
+<section class="block" id="competitors">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">03</div>
+      <div>
+        <div class="label">Competitors</div>
+        <h2>Three kinds of rival, and no single script beats all of them</h2>
+        <p>These are buying-position comparisons, not claims that one vendor universally wins.</p>
+      </div>
+    </div>
+
+    <div class="comp" role="table" aria-label="Competitor comparison">
+      <div class="comp-row comp-head" role="row">
+        <div role="columnheader">Competitor</div>
+        <div role="columnheader">Why customers consider it</div>
+        <div role="columnheader">Veeam&rsquo;s credible counterposition</div>
+      </div>
+      <div class="comp-row" role="row">
+        <div class="comp-name" role="rowheader">Rubrik<em>Security-led platform</em></div>
+        <div role="cell"><span class="label cell-label">Why customers consider it</span><p>Security-led messaging, policy-driven protection, threat investigation, and cyber recovery. A serious competitor when security leadership drives the purchase.</p></div>
+        <div role="cell"><span class="label cell-label">Veeam counterposition</span><p>Demonstrate security and recovery outcomes alongside infrastructure flexibility, existing investments, and operational fit. Do not let the discussion become &ldquo;Rubrik does security; Veeam does backup.&rdquo;</p></div>
+      </div>
+      <div class="comp-row" role="row">
+        <div class="comp-name" role="rowheader">Commvault<em>Enterprise breadth</em></div>
+        <div role="cell"><span class="label cell-label">Why customers consider it</span><p>Broad enterprise application coverage, complex heterogeneous environments, and multiple deployment models.</p></div>
+        <div role="cell"><span class="label cell-label">Veeam counterposition</span><p>Emphasize recoverability, operational experience, portability, and ecosystem strength. Validate application requirements rather than dismissing Commvault as &ldquo;legacy.&rdquo;</p></div>
+      </div>
+      <div class="comp-row" role="row">
+        <div class="comp-name" role="rowheader">Cohesity / NetBackup<em>Consolidation at scale</em></div>
+        <div role="cell"><span class="label cell-label">Why customers consider it</span><p>Enterprise-scale consolidation, cyber resilience, and access to a substantial NetBackup installed base.</p></div>
+        <div role="cell"><span class="label cell-label">Veeam counterposition</span><p>Position infrastructure choice, recovery flexibility, and the practicality of modernization. Treat NetBackup as part of the Cohesity competitive context.</p></div>
+      </div>
+      <div class="comp-row" role="row">
+        <div class="comp-name" role="rowheader">Dell PowerProtect<em>Integrated infrastructure</em></div>
+        <div role="cell"><span class="label cell-label">Why customers consider it</span><p>Integrated infrastructure, backup appliances, deduplication, and established Dell relationships.</p></div>
+        <div role="cell"><span class="label cell-label">Veeam counterposition</span><p>Lead with software-defined flexibility and heterogeneous environments. Remember that Dell can also participate in architectures containing Veeam.</p></div>
+      </div>
+      <div class="comp-row" role="row">
+        <div class="comp-name" role="rowheader">Druva<em>Managed SaaS</em></div>
+        <div role="cell"><span class="label cell-label">Why customers consider it</span><p>Fully managed SaaS delivery and reduced backup-infrastructure administration.</p></div>
+        <div role="cell"><span class="label cell-label">Veeam counterposition</span><p>Veeam Data Cloud addresses the managed-service requirement for supported workloads; Data Platform serves customers needing more infrastructure control.</p></div>
+      </div>
+      <div class="comp-row" role="row">
+        <div class="comp-name" role="rowheader">Acronis<em>MSP &amp; mid-market</em></div>
+        <div role="cell"><span class="label cell-label">Why customers consider it</span><p>Integrated backup and endpoint cybersecurity, especially for MSPs and smaller organizations.</p></div>
+        <div role="cell"><span class="label cell-label">Veeam counterposition</span><p>Focus on workload requirements, recovery depth, scalability, and partner services&mdash;not a blanket claim that Veeam is always cheaper or simpler.</p></div>
+      </div>
+      <div class="comp-row" role="row">
+        <div class="comp-name" role="rowheader">HYCU / SaaS specialists<em>Niche coverage</em></div>
+        <div role="cell"><span class="label cell-label">Why customers consider it</span><p>Particular application ecosystems and SaaS-protection requirements.</p></div>
+        <div role="cell"><span class="label cell-label">Veeam counterposition</span><p>Demonstrate exact application coverage and recovery capabilities. Broad portfolio claims do not substitute for supported APIs and objects.</p></div>
+      </div>
+      <div class="comp-row" role="row">
+        <div class="comp-name" role="rowheader">Native cloud services<em>Hyperscaler built-ins</em></div>
+        <div role="cell"><span class="label cell-label">Why customers consider it</span><p>Convenience, familiar procurement, and integration with one cloud.</p></div>
+        <div role="cell"><span class="label cell-label">Veeam counterposition</span><p>Show the value of independent protection, cross-environment policies, recovery flexibility, and separation of administrative risk.</p></div>
+      </div>
+    </div>
+    <div class="body-col">
+      <div class="callout">
+        <span class="label">The takeaway</span>
+        <p>Veeam competes with enterprise platforms, managed SaaS providers, and native cloud tools. There is no single competitive script that works across all three.</p>
+      </div>
+      <p class="sources"><span class="label">Sources</span><a href="https://www.gartner.com/reviews/product/veeam-data-platform/alternatives" target="_blank" rel="noopener">Gartner Peer Insights alternatives</a> &middot; <a href="https://www.trustradius.com/products/veeam-data-platform/competitors" target="_blank" rel="noopener">TrustRadius comparisons</a> &middot; <a href="https://www.cysoro.com/blog/veeam-alternatives/" target="_blank" rel="noopener">Current competitive overview</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 04 PORTFOLIO -->
+<section class="block tinted" id="portfolio">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">04</div>
+      <div>
+        <div class="label">Product Portfolio</div>
+        <h2>Four product families, one expansion path</h2>
+        <p>The naming can become a small endurance event. Differentiation is the combination of capabilities, flexibility, and ecosystem&mdash;not one magical feature nobody else has.</p>
+      </div>
+    </div>
+    <div class="body-col">
+      <h3 class="sub"><span class="k">A</span>Portfolio map</h3>
+      <div class="tiers">
+        <div class="tier"><div class="tier-label"><small>Customer-operated</small>Veeam Data Platform</div><div class="tier-body"><p>Software the customer or partner operates: backup, replication, monitoring, and orchestrated recovery.</p><p>Licensed via the portable Universal License across supported workload types.</p></div></div>
+        <div class="tier"><div class="tier-label"><small>Veeam-operated</small>Veeam Data Cloud</div><div class="tier-body"><p>Managed backup services that bundle software, infrastructure, and storage.</p><p>For customers buying an operational outcome rather than software they must run.</p></div></div>
+        <div class="tier"><div class="tier-label"><small>Managed storage</small>Veeam Vault</div><div class="tier-body"><p>Managed immutable cloud storage for backup copies.</p><p>A storage destination and attachment opportunity&mdash;not a replacement for the backup engine.</p></div></div>
+        <div class="tier"><div class="tier-label"><small>Intelligence layer</small>DataAI Command Platform</div><div class="tier-body"><p>The broader intelligence, security, governance, and resilience platform built after the Securiti AI acquisition.</p><p>Precision rollback of unwanted AI-driven changes starts with Microsoft 365, with more workloads to follow.</p></div></div>
+      </div>
+
+      <h3 class="sub"><span class="k">B</span>Core Data Platform components</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Product</th><th>What it does</th><th>Customer value</th><th>What to scrutinize</th></tr></thead>
+          <tbody>
+            <tr><td class="q">Veeam Backup &amp; Replication</td><td>Core backup, replication, and recovery engine for supported infrastructure and workloads.</td><td>Protects applications and data; enables multiple recovery paths, including Instant Recovery and granular restore.</td><td>Workload-specific support, architecture sizing, recovery performance, and administration.</td></tr>
+            <tr><td class="q">Veeam ONE</td><td>Monitoring, reporting, analytics, capacity planning, and operational visibility.</td><td>Identifies protection gaps and operational problems before recovery is needed.</td><td>Whether insights drive corrective action rather than merely producing more dashboards.</td></tr>
+            <tr><td class="q">Veeam Recovery Orchestrator</td><td>Automates recovery plans, testing, and documentation.</td><td>Makes recovery repeatable and provides evidence for audits and business-continuity planning.</td><td>Application dependencies, supported recovery scenarios, clean-room design, and regular testing.</td></tr>
+            <tr><td class="q">Veeam Software Appliance</td><td>Pre-hardened Linux-based deployment option, with a migration path from Windows-based backup servers.</td><td>Simplifies the underlying backup-server operating environment.</td><td>Migration planning, compatibility, operational processes, and upgrade requirements.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub"><span class="k">C</span>Edition packaging</h3>
+      <div class="tiers">
+        <div class="tier step"><div class="tier-label"><small>Edition 1</small>Foundation</div><div class="tier-body"><p>Core backup and recovery.</p><p>Protect the workload.</p></div></div>
+        <div class="tier step"><div class="tier-label"><small>Edition 2</small>Advanced</div><div class="tier-body"><p>Adds monitoring, analytics, and expanded threat-related capabilities.</p><p>Understand protection risk.</p></div></div>
+        <div class="tier step"><div class="tier-label"><small>Edition 3</small>Premium</div><div class="tier-body"><p>Adds recovery orchestration and associated compliance and reporting capabilities.</p><p>Prove the business can recover.</p></div></div>
+      </div>
+      <div class="callout">
+        <span class="label">Sales interpretation</span>
+        <p>The expansion path runs from <strong>&ldquo;protect the workload&rdquo;</strong> to <strong>&ldquo;understand protection risk&rdquo;</strong> to <strong>&ldquo;prove the business can recover.&rdquo;</strong> A green backup dashboard is comforting; it is not, by itself, a business-continuity strategy.</p>
+      </div>
+
+      <h3 class="sub"><span class="k">D</span>Veeam Data Cloud offerings</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Offering</th><th>Protection scope</th><th>Strongest business case</th><th>Key evaluation issue</th></tr></thead>
+          <tbody>
+            <tr><td class="q">Microsoft 365</td><td>Exchange, SharePoint, OneDrive, and Teams data.</td><td>Independent recovery and retention without operating backup infrastructure.</td><td>Exact object coverage, restore speed, retention, and data location.</td></tr>
+            <tr><td class="q">Microsoft Entra ID</td><td>Directory objects such as users, groups, roles, and application registrations.</td><td>Recover identity configuration after mistakes or malicious changes.</td><td>Dependencies and restore scope; identity recovery is not identical to ordinary file recovery.</td></tr>
+            <tr><td class="q">Salesforce</td><td>Business data, metadata, and attachments.</td><td>Recover from deletion, integration errors, or configuration changes.</td><td>Relationship-aware recovery, metadata support, and application limits.</td></tr>
+            <tr><td class="q">Microsoft Azure</td><td>Supported Azure workloads, including virtual machines and SQL databases.</td><td>Managed cloud protection with less customer-operated infrastructure.</td><td>Supported services and regions, recovery objectives, and cloud consumption implications.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="alert">
+        <span class="label">Avoid the lazy pitch</span>
+        <p>&ldquo;Microsoft doesn&rsquo;t protect your data&rdquo; invites an easy correction. Microsoft provides native resilience, retention, and backup capabilities. The credible discussion is whether those capabilities satisfy the customer&rsquo;s independent-copy, recovery, retention, and administrative-separation requirements.</p>
+      </div>
+
+      <h3 class="sub"><span class="k">E</span>What is technologically different</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Capability</th><th>Business value</th><th>Honest caveat</th></tr></thead>
+          <tbody>
+            <tr><td class="q">Infrastructure flexibility &amp; portability</td><td>Customers can modernize infrastructure without automatically replacing their protection strategy.</td><td>&ldquo;No lock-in&rdquo; is shorthand; backup formats, retention, and migration still create switching costs. The stronger claim is reduced dependence on one infrastructure vendor.</td></tr>
+            <tr><td class="q">Recovery, not just backup jobs</td><td>Instant Recovery, granular restore, automated testing, and orchestration reduce downtime and prove plans work.</td><td>Recovery objectives depend on architecture and regular testing, not features alone.</td></tr>
+            <tr><td class="q">Layered ransomware protection</td><td>Immutability, access controls, malware detection, and clean-room recovery (expanded in the December 2026 release) preserve recovery options.</td><td>Immutable does not mean malware-free; clean recovery needs detection, investigation, and disciplined execution.</td></tr>
+            <tr><td class="q">Data and AI context</td><td>Knowing which data is sensitive, who changed it, and what to restore first&mdash;not just that it can be restored.</td><td>Not every new capability spans every workload yet; validate supported scope.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sources"><span class="label">Sources</span><a href="https://www.veeam.com/products/downloads.html" target="_blank" rel="noopener">Product catalog</a> &middot; <a href="https://www.veeam.com/pricing/how-to-buy.html" target="_blank" rel="noopener">Edition comparison &amp; licensing</a> &middot; <a href="https://www.veeam.com/products/veeam-data-cloud.html" target="_blank" rel="noopener">Veeam Data Cloud</a> &middot; <a href="https://www.veeam.com/platform" target="_blank" rel="noopener">DataAI Command Platform</a> &middot; <a href="https://www.veeam.com/company/press-release/veeam-data-platform-v13-2-expands-platform-support-and-advances-data-resilience-from-protection-to-proven-recovery.html" target="_blank" rel="noopener">Data Platform v13.2 announcement</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 05 OUTLOOK -->
+<section class="block" id="outlook">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">05</div>
+      <div>
+        <div class="label">Outlook</div>
+        <h2>Strong foundation, demanding execution agenda</h2>
+      </div>
+    </div>
+    <div class="body-col">
+      <div class="assess">
+        <div>
+          <span class="label">My assessment</span>
+          <p class="big">Favorable market relevance, substantial expansion potential, and a demanding execution agenda.</p>
+        </div>
+        <div>
+          <span class="label">What I would not claim</span>
+          <p style="margin-top:8px">I would not attach a revenue forecast or IPO timetable without verified guidance. The next stage depends on monetizing Veeam&rsquo;s breadth without becoming unnecessarily complicated.</p>
+        </div>
+      </div>
+
+      <h3 class="sub">Growth opportunities</h3>
+      <ol class="opps">
+        <li><div><h4>Infrastructure budgets &rarr; business-risk priorities</h4><p>Recovery increasingly involves security, identity, compliance, and executive stakeholders&mdash;not just backup administrators.</p><p class="impl"><strong>Sales implication</strong>Lead with business interruption, recovery requirements, and evidence. Product features support the argument; they are not the argument.</p></div></li>
+        <li><div><h4>Expanding the installed base</h4><p>Veeam can pursue additional workloads, managed services, secure storage, orchestration, and data-security capabilities within existing customers.</p><p class="impl"><strong>Sales implication</strong>Account planning and customer adoption become as important as new-logo acquisition.</p></div></li>
+        <li><div><h4>Managed cloud and SaaS delivery</h4><p>Data Cloud and Vault make protection easier to consume for customers that do not want to operate more infrastructure.</p><p class="impl"><strong>Sales implication</strong>Sellers must understand operating-model preferences, not assume every customer wants the same deployment.</p></div></li>
+        <li><div><h4>Infrastructure diversification</h4><p>The latest release adds or expands support across multiple private-cloud and virtualization platforms.</p><p class="impl"><strong>Sales implication</strong>Infrastructure change creates a recovery and migration conversation&mdash;even when the customer is not actively replacing backup software.</p></div></li>
+        <li><div><h4>Data security and AI governance</h4><p>The Securiti AI combination gives Veeam a broader proposition around discovering sensitive data, controlling access, and recovering from unwanted changes.</p><p class="impl"><strong>Sales implication</strong>Larger opportunity, but more stakeholders, stronger specialization requirements, and potentially longer sales cycles.</p></div></li>
+      </ol>
+
+      <h3 class="sub">Risks to watch</h3>
+      <div class="risks">
+        <div class="risk"><h4>Portfolio complexity</h4><p>More products can increase account opportunity&mdash;or create confusion.</p></div>
+        <div class="risk"><h4>Competitive convergence</h4><p>Competitors also offer immutability, threat detection, cloud protection, and AI messaging.</p></div>
+        <div class="risk"><h4>Integration execution</h4><p>Acquiring capabilities is easier than creating a consistent buying and operating experience.</p></div>
+        <div class="risk"><h4>Operational credibility</h4><p>Recovery vendors must earn trust through security, support, and tested outcomes.</p></div>
+        <div class="risk"><h4>Partner readiness</h4><p>A broader portfolio requires deeper partner skills, not simply another certification slide.</p></div>
+        <div class="risk"><h4>Commercial discipline</h4><p>Expansion must translate into adoption, retention, and profitable growth&mdash;not shelfware.</p></div>
+      </div>
+      <p class="sources"><span class="label">Sources</span><a href="https://www.veeam.com/platform" target="_blank" rel="noopener">Veeam&rsquo;s current platform strategy</a> &middot; <a href="https://www.veeam.com/company/press-release/veeam-data-platform-v13-2-expands-platform-support-and-advances-data-resilience-from-protection-to-proven-recovery.html" target="_blank" rel="noopener">Latest release</a></p>
+
+      <blockquote class="pull">&ldquo;Veeam&rsquo;s opportunity is to turn its leadership in backup and recovery into a broader role in enterprise resilience and trusted data&mdash;not just sell more backup licenses.&rdquo;<cite>Bottom line</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- 06 PREP -->
+<section class="block tinted" id="prep" style="padding-bottom:0;border-bottom:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">06</div>
+      <div>
+        <div class="label">Interview Prep</div>
+        <h2>Motivation, market understanding, leadership fit</h2>
+        <p>For HR, demonstrate clear communication and judgment. You do not need to recite the product catalog.</p>
+      </div>
+    </div>
+    <div class="body-col">
+      <ul class="qa">
+        <li>
+          <div class="qa-label"><b>Q1</b>Motivation</div>
+          <div class="qa-body">
+            <p class="qa-q">&ldquo;Why Veeam?&rdquo;</p>
+            <p class="qa-a">&ldquo;What interests me is the combination of an established market position and a meaningful next stage of growth. Veeam has a large customer base and partner ecosystem, but the opportunity is expanding beyond backup into cyber resilience, SaaS protection, identity recovery, and data security.</p>
+            <p class="qa-a">My sales and channel background is relevant to helping customers understand that broader value and helping partners turn it into repeatable business. I&rsquo;m particularly interested in how Veeam is connecting its established recovery strengths with its newer data and AI trust strategy.&rdquo;</p>
+          </div>
+        </li>
+        <li>
+          <div class="qa-label"><b>Q2</b>Market judgment</div>
+          <div class="qa-body">
+            <p class="qa-q">&ldquo;What do you see as Veeam&rsquo;s biggest challenge?&rdquo;</p>
+            <p class="qa-a">&ldquo;Translating a broader portfolio into a simple customer story and a repeatable sales motion. Veeam has credibility in backup and recovery. The challenge is extending that credibility into security and governance while maintaining customer adoption, partner productivity, and execution discipline.&rdquo;</p>
+          </div>
+        </li>
+        <li>
+          <div class="qa-label"><b>Q3</b>Leadership approach</div>
+          <div class="qa-body">
+            <p class="qa-q">&ldquo;What would you want to understand first?&rdquo;</p>
+            <p class="qa-a">&ldquo;The growth priorities for this organization, the balance between new-logo acquisition and installed-base expansion, and where execution is constrained today&mdash;coverage, skills, pipeline creation, partner engagement, or conversion.&rdquo;</p>
+          </div>
+        </li>
+      </ul>
+
+      <h3 class="sub">Good questions to ask HR</h3>
+      <ol class="asks">
+        <li>&ldquo;What business need prompted this hire, and what would success look like in the first year?&rdquo;</li>
+        <li>&ldquo;How is the broader data and AI trust strategy changing the skills Veeam needs in its sales leadership?&rdquo;</li>
+        <li>&ldquo;How do field sales, channel teams, specialists, and customer success share accountability?&rdquo;</li>
+        <li>&ldquo;What distinguishes leaders who thrive at Veeam from those who struggle?&rdquo;</li>
+        <li>&ldquo;How would you describe the balance between growth expectations and the resources available to achieve them?&rdquo;</li>
+        <li>&ldquo;What concerns about my background should I address before the next stage?&rdquo;</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="pillars-band">
+    <div class="wrap">
+      <div class="label">Before you walk in</div>
+      <h3>The five things to remember</h3>
+      <ol class="pillars">
+        <li><h4>Leader, not startup</h4><p>Scale and installed base are central advantages.</p></li>
+        <li><h4>More than backup</h4><p>Recovery, security, identity, SaaS, and governance are the expansion story.</p></li>
+        <li><h4>Flexibility matters</h4><p>Infrastructure choice and recovery options are credible differentiators.</p></li>
+        <li><h4>Competition is serious</h4><p>Especially Rubrik, Commvault, and Cohesity in enterprise accounts.</p></li>
+        <li><h4>Execution is the opportunity</h4><p>Make the broader portfolio understandable, adopted, and commercially productive.</p></li>
+      </ol>
+      <blockquote class="pull">&ldquo;Veeam&rsquo;s opportunity is to turn its leadership in backup and recovery into a broader role in enterprise resilience and trusted data&mdash;not just sell more backup licenses.&rdquo;<cite>If you remember only one line</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-title">Veeam: Interview Briefing &amp; Product Analysis</div>
+    <p>Prepared for Gene Hawks &middot; Research current to December 27, 2026.</p>
+    <p>Company metrics and analyst rankings are company-reported and attributed to their sources. Competitive judgments and outlook are independent analysis, not Veeam guidance. <a href="#top">Back to top</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.querySelector('.nav-toggle'),list=document.getElementById('nav-links'),icon=btn.querySelector('i');
+  function set(open){list.classList.toggle('open',open);btn.setAttribute('aria-expanded',open);icon.className=open?'fa-solid fa-xmark':'fa-solid fa-bars';}
+  btn.addEventListener('click',function(){set(!list.classList.contains('open'));});
+  list.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
+})();
+</script>
+</body>
+</html>
